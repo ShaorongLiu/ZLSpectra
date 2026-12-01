@@ -17,7 +17,7 @@ The Windows test covered SG-window adjustment, guide curves, result review/revis
 
 ## Repository
 
-https://github.com/ShaoronLiu/ZLSpectra
+https://github.com/ShaorongLiu/ZLSpectra
 
 ## Start
 
