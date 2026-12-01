@@ -69,7 +69,7 @@ Affiliations: Lanzhou University; Southern University of Science and Technology;
 
 ## Citation
 
-The ZLSpectra manuscript is in preparation. No journal acceptance or software DOI is asserted in this snapshot. See `CITATION.cff` for the software authors. Please also cite the original publications for the data and mineral methods you use.
+See `CITATION.cff` for the software citation and authors. Please also cite the original publications for the data and mineral methods you use.
 
 ## License
 
