@@ -6,7 +6,14 @@ ZLSpectra integrates mineral-proxy extraction, interactive feature selection and
 
 ## Tested environment
 
-Author-reported successful validation: MATLAB 26.1 on macOS 26.6.2 (build 25G83), using 30 hematite and 24 calcium carbonate spectra. Dependency analysis identified MATLAB only. Windows has not yet been tested.
+Author-reported tested environments:
+
+| Operating system | MATLAB | Reported result |
+|---|---|---|
+| macOS 26.6.2 (build 25G83) | 26.1 | Both validation cases completed: 30 hematite and 24 calcium carbonate spectra |
+| Windows 11 Home, Chinese edition, 25H2 (OS build 26200.9711) | 9.13.0 (R2022b) | Both validation cases and the listed GUI functions completed without reported errors |
+
+The Windows test covered SG-window adjustment, guide curves, result review/revision, Excel export, configurable processing and RelHm+Gt calculation. Dependency analysis on the Mac identified MATLAB only; a separate Windows dependency report has not been supplied. R2022b is the oldest author-reported tested release, not an established minimum requirement.
 
 ## Repository
 
