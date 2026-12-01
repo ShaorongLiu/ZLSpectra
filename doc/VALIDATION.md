@@ -35,3 +35,7 @@ Both workbooks contain Sample ID, Minimum (nm), Maximum (nm), and the mineral-in
 ## Parameter confirmation
 
 The author confirmed a quadratic polynomial for the second-stage derivative calculation. The current code also uses quadratic first-stage smoothing for hematite and calcium carbonate: est_calculateD2 passes the same order to both stages. This is verified from the current source, not from parameter metadata in the historical reference workbooks. The first-stage order used when generating those older workbooks was not separately recalled by the author.
+
+## Windows execution check
+
+On 2026-11-28 the author reported successful completion of both validation cases and all listed GUI functions on Windows 11 Home, Chinese edition, 25H2 (OS build 26200.9711), using MATLAB 9.13.0 (R2022b), without errors. The GUI functions checked included SG-window adjustment, guide curves, result review/revision, Excel export, configurable processing and RelHm+Gt calculation. This confirms reported execution on this configuration; it does not establish bitwise equality of Mac and Windows outputs.
