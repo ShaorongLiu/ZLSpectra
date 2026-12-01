@@ -250,6 +250,6 @@ For a reproducible report, retain the original spectra, processing grid, SG wind
 
 ## 16. User support and references
 
-When reporting a problem, provide the MATLAB version, operating system, selected module/mineral, processing settings, exact error text and a small input example that reproduces the problem. Do not include private data without permission. Report issues through https://github.com/ShaoronLiu/ZLSpectra/issues .
+When reporting a problem, provide the MATLAB version, operating system, selected module/mineral, processing settings, exact error text and a small input example that reproduces the problem. Do not include private data without permission. Report issues through https://github.com/ShaorongLiu/ZLSpectra/issues .
 
 See INSTALLATION.md for the author-reported macOS and Windows environments, METHODS.md for literature and parameter provenance, and data/README.md for data attribution. The screenshots are from the ZLSpectra manuscript and should remain with the documentation when redistributed.

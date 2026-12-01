@@ -17,7 +17,7 @@ Before tagging a public release, confirm any parameters not stored in the older 
 
 ## Repository preparation update
 
-Repository address supplied by author: https://github.com/ShaoronLiu/ZLSpectra . Public file availability was not independently verified during packaging. An illustrated English user guide and manuscript code-availability wording are included. The author confirmed the second-stage quadratic polynomial and reports permission from the data provider for public uploading.
+Repository address supplied by author: https://github.com/ShaorongLiu/ZLSpectra . The public repository was checked on 2026-12-01. An illustrated English user guide and manuscript code-availability wording are included. The author confirmed the second-stage quadratic polynomial and reports permission from the data provider for public uploading.
 
 ## Windows validation update 2026-11-28
 
